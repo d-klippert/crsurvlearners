@@ -1,0 +1,27 @@
+Package: crsurvlearners
+Type: Package
+Title: Meta-Learners for Competing Risks
+Version: 0.1.0
+Authors@R: c(
+    person("Daniel", "Klippert", email = "daniel.klippert@tu-dortmund.de", role = c("aut", "cre")),
+    person("Sarah", "Friedrich-Welz", role = "ctb"),
+    person("Markus", "Pauly", role = "ctb"))
+Date: 2026-06-03
+Maintainer: The package maintainer <daniel.klippert@tu-dortmund.de>
+Description: Meta-Learners for CATE estimation in competing risks survival settings
+Encoding: UTF-8
+LazyData: true
+Imports: 
+    caret,
+    glmnet,
+    grf (>= 2.2.0),
+    mlr3 (== 0.22.1),
+    mlr3verse,
+    mlr3tuning (>= 1.3.0),
+    paradox,
+    prodlim,
+    randomForestSRC (>= 3.1.0),
+    riskRegression,
+    survival
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
